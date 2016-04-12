@@ -1,10 +1,2 @@
-# 今日は
-・githubにアカウント登録
-・educationをリクエスト
-・github.ioにgithub.pagesを作成
-    ・html
-    ・github.ioを見る
-・wikiを使う
- 　・markdown
-   ・wikiを使ってメモを取る
-   ・複数ページを作ってみる
+# 2016/04/12
+第１回目JSP
